@@ -1,0 +1,349 @@
+{
+  "summary": {
+    "total_admission_records": 29983,
+    "unique_enquiry_ids_in_admission": 29983,
+    "existing_in_enquiry": 29916,
+    "missing_from_enquiry": 67,
+    "affected_admission_records": 67,
+    "generated_at": "2026-06-01T07:36:30.990Z"
+  },
+  "missing_enquiry_ids": [
+    "69f888714bd6f2b483db333b",
+    "69d7823519b170b35fa39bde",
+    "69d77bdce8d4b46b349cf49c",
+    "69d77775e8d4b46b349cd6d0",
+    "69d73c6b9da58b9f20315253",
+    "69d729137b81ca2ebdd3fe7f",
+    "69d7262f7b81ca2ebdd3f5fe",
+    "69d7234e7b81ca2ebdd3ebfb",
+    "69d714107b81ca2ebdd3cb7d",
+    "69ce1e57c0da3c3cd35b2e90",
+    "69ce1c0dc0da3c3cd35b25e9",
+    "69ce15ab20686a8775aea96d",
+    "69ce132d20686a8775ae9bf5",
+    "698d9e58e2af5d35025e11f4",
+    "698878dcd0dd7c5c89b9e3fe",
+    "698038268e74cd647c402a33",
+    "697338bcb07c22d785c98548",
+    "6973371cb07c22d785c97f1e",
+    "6926d25fcf6be94ea8740e86",
+    "691f0e9b80592aab771198ac",
+    "690b83637bf7286f162f70fd",
+    "6904bd341e2b6e85fea982af",
+    "6903098865945338dba6fd6d",
+    "6902fc10ee868f7fe728f4a2",
+    "6902e383971d67d5a4ef053b",
+    "68ff39cbed53c4128634aeed",
+    "68fcb6060ec0a9c26830c1fa",
+    "68fcb5140ec0a9c26830c0ef",
+    "68fc95320ec0a9c268309151",
+    "68fc75e391da26d77da82c5d",
+    "68fc72d549d14e46bf8f5fe7",
+    "68fc692c3fcfaf8e6e0ac2d4",
+    "68fb4ed6b6e88a676bbc02d0",
+    "68fb4bedb6e88a676bbbfe18",
+    "68fb0a6bd721167312c09769",
+    "68f35c444887c5f333308ba0",
+    "68ef395b740cf2d7e9604d1c",
+    "68ecca4ca1d1a3f5127b79c6",
+    "68ecbce6a1d1a3f5127b64c9",
+    "68ea000ca2d4d1e5be98411e",
+    "68e9f17d69c5ef68940bbb70",
+    "68e4b0b7e1f7dd67fc5ba28a",
+    "68dbbbd360037a72b51a3d94",
+    "68dbb6ca60037a72b51a2cca",
+    "68dbb5e160037a72b51a29de",
+    "68db947af88b2f47188570c2",
+    "68dad869537772d1aa52f939",
+    "68da374062af165c03be73f5",
+    "68d672d189e4175ee1f282b4",
+    "68d63e0c0eca83a80374cc41",
+    "68d0c842cde1be8eaf68d855",
+    "68ce7485572bdcfa3bbfb721",
+    "68c009f3c1ae6ffd89caa8de",
+    "68a703ddcc1d29a0a5e76eb2",
+    "6899b95f4bde8b9eb5b82643",
+    "688331722e24ca6f6fc74ff9",
+    "686b972e6705c81af36ca388",
+    "686b8d962f5788989f13173e",
+    "685fb8e7379de71f456be149",
+    "6814a4f6fc1a01a94d170a75",
+    "67eb7c68c27f181557af8265",
+    "67cc2b349cb101b554c66697",
+    "67cac6e596605c073fe919ae",
+    "67bd38a0bc236c28d88e47a0",
+    "67bc86754895eff05e07d161",
+    "67bc7b754895eff05e079904",
+    "67bc7b504895eff05e07983a"
+  ],
+  "affected_admissions": [
+    {
+      "admission_id": "69f9ce2dc378abcfe181440b",
+      "enquiry_id": "69f888714bd6f2b483db333b"
+    },
+    {
+      "admission_id": "69d7861e19b170b35fa3b270",
+      "enquiry_id": "69d7823519b170b35fa39bde"
+    },
+    {
+      "admission_id": "69d7886319b170b35fa3bcd7",
+      "enquiry_id": "69d77bdce8d4b46b349cf49c"
+    },
+    {
+      "admission_id": "69d77b0be8d4b46b349cee51",
+      "enquiry_id": "69d77775e8d4b46b349cd6d0"
+    },
+    {
+      "admission_id": "69d76933c252e2cccbc93eb6",
+      "enquiry_id": "69d73c6b9da58b9f20315253"
+    },
+    {
+      "admission_id": "69d7676475926538803785f4",
+      "enquiry_id": "69d729137b81ca2ebdd3fe7f"
+    },
+    {
+      "admission_id": "69d766bc759265388037830f",
+      "enquiry_id": "69d7262f7b81ca2ebdd3f5fe"
+    },
+    {
+      "admission_id": "69d7665475926538803781ae",
+      "enquiry_id": "69d7234e7b81ca2ebdd3ebfb"
+    },
+    {
+      "admission_id": "69d71b0c7b81ca2ebdd3d43b",
+      "enquiry_id": "69d714107b81ca2ebdd3cb7d"
+    },
+    {
+      "admission_id": "69ce1ee5c0da3c3cd35b313f",
+      "enquiry_id": "69ce1e57c0da3c3cd35b2e90"
+    },
+    {
+      "admission_id": "69ce1d24c0da3c3cd35b29f1",
+      "enquiry_id": "69ce1c0dc0da3c3cd35b25e9"
+    },
+    {
+      "admission_id": "69ce15ce20686a8775aeaa8f",
+      "enquiry_id": "69ce15ab20686a8775aea96d"
+    },
+    {
+      "admission_id": "69ce13a320686a8775ae9ed9",
+      "enquiry_id": "69ce132d20686a8775ae9bf5"
+    },
+    {
+      "admission_id": "698e3565d0d9977759dcaf02",
+      "enquiry_id": "698d9e58e2af5d35025e11f4"
+    },
+    {
+      "admission_id": "698879aad0dd7c5c89b9e4a1",
+      "enquiry_id": "698878dcd0dd7c5c89b9e3fe"
+    },
+    {
+      "admission_id": "698038a08e74cd647c402ce9",
+      "enquiry_id": "698038268e74cd647c402a33"
+    },
+    {
+      "admission_id": "69733bee277995995e34dae7",
+      "enquiry_id": "697338bcb07c22d785c98548"
+    },
+    {
+      "admission_id": "697337a8b07c22d785c9819c",
+      "enquiry_id": "6973371cb07c22d785c97f1e"
+    },
+    {
+      "admission_id": "69afaa9abb14fb78f7b2695c",
+      "enquiry_id": "6926d25fcf6be94ea8740e86"
+    },
+    {
+      "admission_id": "69273ad367be5f4a525d5439",
+      "enquiry_id": "691f0e9b80592aab771198ac"
+    },
+    {
+      "admission_id": "690b841a7bf7286f162f717a",
+      "enquiry_id": "690b83637bf7286f162f70fd"
+    },
+    {
+      "admission_id": "6904bd6905915919d2f40d43",
+      "enquiry_id": "6904bd341e2b6e85fea982af"
+    },
+    {
+      "admission_id": "690309a9ee868f7fe72914d9",
+      "enquiry_id": "6903098865945338dba6fd6d"
+    },
+    {
+      "admission_id": "6903009298852716ee2797c3",
+      "enquiry_id": "6902fc10ee868f7fe728f4a2"
+    },
+    {
+      "admission_id": "6902e3db971d67d5a4ef05c6",
+      "enquiry_id": "6902e383971d67d5a4ef053b"
+    },
+    {
+      "admission_id": "69008d4c8346eed95cb1898c",
+      "enquiry_id": "68ff39cbed53c4128634aeed"
+    },
+    {
+      "admission_id": "68fcb6249efd2e1397f40f7f",
+      "enquiry_id": "68fcb6060ec0a9c26830c1fa"
+    },
+    {
+      "admission_id": "68fcb5910ec0a9c26830c17c",
+      "enquiry_id": "68fcb5140ec0a9c26830c0ef"
+    },
+    {
+      "admission_id": "69049001209d9348110066f0",
+      "enquiry_id": "68fc95320ec0a9c268309151"
+    },
+    {
+      "admission_id": "68ff30f5ed53c4128634a106",
+      "enquiry_id": "68fc75e391da26d77da82c5d"
+    },
+    {
+      "admission_id": "68fc733049d14e46bf8f609a",
+      "enquiry_id": "68fc72d549d14e46bf8f5fe7"
+    },
+    {
+      "admission_id": "68fc85a749d14e46bf8f7957",
+      "enquiry_id": "68fc692c3fcfaf8e6e0ac2d4"
+    },
+    {
+      "admission_id": "68ff371b830be5e100053b51",
+      "enquiry_id": "68fb4ed6b6e88a676bbc02d0"
+    },
+    {
+      "admission_id": "68fb5c25b6e88a676bbc1ac3",
+      "enquiry_id": "68fb4bedb6e88a676bbbfe18"
+    },
+    {
+      "admission_id": "68fb0af30f342a5ea98294d0",
+      "enquiry_id": "68fb0a6bd721167312c09769"
+    },
+    {
+      "admission_id": "68ff2a9ced53c41286349833",
+      "enquiry_id": "68f35c444887c5f333308ba0"
+    },
+    {
+      "admission_id": "68f317878729033c547b5318",
+      "enquiry_id": "68ef395b740cf2d7e9604d1c"
+    },
+    {
+      "admission_id": "68ecd5cba5d7de53a49fa3f5",
+      "enquiry_id": "68ecca4ca1d1a3f5127b79c6"
+    },
+    {
+      "admission_id": "68ecd63e13ab6d3ff21a1879",
+      "enquiry_id": "68ecbce6a1d1a3f5127b64c9"
+    },
+    {
+      "admission_id": "68ec9495c464c31d833e5d4a",
+      "enquiry_id": "68ea000ca2d4d1e5be98411e"
+    },
+    {
+      "admission_id": "68ecd520a5d7de53a49fa252",
+      "enquiry_id": "68e9f17d69c5ef68940bbb70"
+    },
+    {
+      "admission_id": "68ff4aa8713caa0142553da8",
+      "enquiry_id": "68e4b0b7e1f7dd67fc5ba28a"
+    },
+    {
+      "admission_id": "68f33f1efbf189aae5f89580",
+      "enquiry_id": "68dbbbd360037a72b51a3d94"
+    },
+    {
+      "admission_id": "68dbbae5bbc843850ab49ca3",
+      "enquiry_id": "68dbb6ca60037a72b51a2cca"
+    },
+    {
+      "admission_id": "68dbb8f260037a72b51a346d",
+      "enquiry_id": "68dbb5e160037a72b51a29de"
+    },
+    {
+      "admission_id": "68dbab1a7f5ac823864147e3",
+      "enquiry_id": "68db947af88b2f47188570c2"
+    },
+    {
+      "admission_id": "68db1e5ff9bf6850d2e59246",
+      "enquiry_id": "68dad869537772d1aa52f939"
+    },
+    {
+      "admission_id": "68dc9976fa34fdf415a84bc9",
+      "enquiry_id": "68da374062af165c03be73f5"
+    },
+    {
+      "admission_id": "68dca446884a4d4a43b9af95",
+      "enquiry_id": "68d672d189e4175ee1f282b4"
+    },
+    {
+      "admission_id": "68dcc4fb884a4d4a43b9ddae",
+      "enquiry_id": "68d63e0c0eca83a80374cc41"
+    },
+    {
+      "admission_id": "68d7b2d02d95255cc26340c0",
+      "enquiry_id": "68d0c842cde1be8eaf68d855"
+    },
+    {
+      "admission_id": "68d50af94022d6dcbda72501",
+      "enquiry_id": "68ce7485572bdcfa3bbfb721"
+    },
+    {
+      "admission_id": "68c00b38f7a8caeb43d0df32",
+      "enquiry_id": "68c009f3c1ae6ffd89caa8de"
+    },
+    {
+      "admission_id": "68a709b1cc1d29a0a5e77315",
+      "enquiry_id": "68a703ddcc1d29a0a5e76eb2"
+    },
+    {
+      "admission_id": "68dbaa397f5ac823864145a6",
+      "enquiry_id": "6899b95f4bde8b9eb5b82643"
+    },
+    {
+      "admission_id": "68835983c46a65ebdb5cf338",
+      "enquiry_id": "688331722e24ca6f6fc74ff9"
+    },
+    {
+      "admission_id": "686b99f2a8a9329588b35ce4",
+      "enquiry_id": "686b972e6705c81af36ca388"
+    },
+    {
+      "admission_id": "686b90329c4e20e7dda5c11c",
+      "enquiry_id": "686b8d962f5788989f13173e"
+    },
+    {
+      "admission_id": "68da2039e6d01d680bb2232b",
+      "enquiry_id": "685fb8e7379de71f456be149"
+    },
+    {
+      "admission_id": "682c45680dbbd542475fa9ac",
+      "enquiry_id": "6814a4f6fc1a01a94d170a75"
+    },
+    {
+      "admission_id": "685a44cd44f1f066f2f6665b",
+      "enquiry_id": "67eb7c68c27f181557af8265"
+    },
+    {
+      "admission_id": "67d139b3c5f96315eb4eb6cd",
+      "enquiry_id": "67cc2b349cb101b554c66697"
+    },
+    {
+      "admission_id": "67cad3fe11436930ed4cb915",
+      "enquiry_id": "67cac6e596605c073fe919ae"
+    },
+    {
+      "admission_id": "67bd39c5bc236c28d88e4859",
+      "enquiry_id": "67bd38a0bc236c28d88e47a0"
+    },
+    {
+      "admission_id": "67bc86754895eff05e07d162",
+      "enquiry_id": "67bc86754895eff05e07d161"
+    },
+    {
+      "admission_id": "67bc7b754895eff05e079905",
+      "enquiry_id": "67bc7b754895eff05e079904"
+    },
+    {
+      "admission_id": "67bc7b504895eff05e07983a",
+      "enquiry_id": "67bc7b504895eff05e07983a"
+    }
+  ]
+}

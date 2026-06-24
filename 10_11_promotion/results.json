@@ -1,0 +1,57 @@
+[
+  {
+    "studentId": 18021,
+    "status": "created",
+    "payload": {
+      "academic_year_id": 27,
+      "student_id": 18021,
+      "request_type": "lc_request",
+      "reason_id": 204,
+      "comment": "Grade 10 to 11 promotion",
+      "next_school_id": 84,
+      "next_board_id": 3,
+      "next_course_id": 4,
+      "next_shift_id": 2,
+      "next_stream_id": 4,
+      "next_grade_id": 11,
+      "next_host_id": null,
+      "next_lob_id": 27,
+      "next_brand_id": 1,
+      "applied_on": "2026-06-23T18:41:22.385Z"
+    },
+    "response": {
+      "status": 200,
+      "data": {
+        "academic_year_id": 27,
+        "student_id": 18021,
+        "request_type": "lc_request",
+        "reason_id": 204,
+        "comment": "Grade 10 to 11 promotion",
+        "is_processed": false,
+        "next_school_id": 84,
+        "next_board_id": 3,
+        "next_course_id": 4,
+        "next_shift_id": 2,
+        "next_stream_id": 4,
+        "next_grade_id": 11,
+        "next_host_id": null,
+        "next_lob_id": 27,
+        "applied_on": "2026-06-23T18:41:22.385Z",
+        "created_at": "2026-06-23T18:41:22.857Z",
+        "created_by_id": 1,
+        "fee_reallocation_status": "pending",
+        "status_id": 7,
+        "yearly_detail_id": 65941,
+        "enquiry_id": null,
+        "updated_by_id": null,
+        "revoked_on": null,
+        "created_user_type": null,
+        "other_details": null,
+        "id": 11693,
+        "updated_at": null
+      },
+      "message": "Student process requests",
+      "success": true
+    }
+  }
+]
